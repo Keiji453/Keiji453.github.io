@@ -1,88 +1,200 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>J.K.Kataoka Website</title>
-    <link rel = "stylesheet" href = "MainStyle.css"/>
-    <link rel = "stylesheet" href = "ProjectStyle.css"/>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
-</head>
-<body>
+    <link rel="stylesheet" href="MainStyle.css" />
+    <link rel="stylesheet" href="ProjectStyle.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
     <!-- Navigation Bar/Menu -->
-    <nav class="navbar"> 
-        <div class="navbar__container">
-            <a href="#topOfPage" id="navbar__logo">KATAOKA.</a>
-            <div class="navbar_toggle" id="mobile-menu">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-            </div>
-            <ul class="navbar__menu">
-            <li class="navbar__btn">
-                <a href="https://www.linkedin.com/in/joaquinkataoka" target = "_blank" class="button">
-                    <img src="Images/LinkedinLogo.png", class = "logo">
-                    Linkedin
-                </a>
-            </li>
-            <li class="navbar__btn">
-                <a href="https://github.com/Keiji453" target = "_blank"  class="button">
-                    <img src="Images/GitHubLogo.png", class = "logo">
-                    GitHub
-                </a>
-            </li>
-            <le class="navbar__btn">
-                <a href="https://www.instagram.com/keiji_kataoka/"  target = "_blank" class="button">
-                    <img src="Images/InstagramLogo.png" class = "logo">
-                    Instagram
-                </a>
-            </le>
-            </ul>
+    <nav class="navbar">
+      <div class="navbar__container">
+        <a href="#topOfPage" id="navbar__logo">KATAOKA.</a>
+        <div class="navbar_toggle" id="mobile-menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
         </div>
+        <ul class="navbar__menu">
+          <li class="navbar__btn">
+            <a
+              href="https://www.linkedin.com/in/joaquinkataoka"
+              target="_blank"
+              class="button"
+            >
+              <img src="Images/LinkedinLogo.png" , class="logo" />
+              Linkedin
+            </a>
+          </li>
+          <li class="navbar__btn">
+            <a
+              href="https://github.com/Keiji453"
+              target="_blank"
+              class="button"
+            >
+              <img src="Images/GitHubLogo.png" , class="logo" />
+              GitHub
+            </a>
+          </li>
+          <le class="navbar__btn">
+            <a
+              href="https://www.instagram.com/keiji_kataoka/"
+              target="_blank"
+              class="button"
+            >
+              <img src="Images/InstagramLogo.png" class="logo" />
+              Instagram
+            </a>
+          </le>
+        </ul>
+      </div>
     </nav>
-    
+
     <!-- Title Section -->
-    <div class="main" id = "topOfPage">
-        <div class="main__container">
-            <div class="main__content">
-                <h1>Joaquin Kataoka.</h1>
-                <h2>Aspiring Computer Engineering Student.</h2>
-            </div>
-            <!--Add links bar here-->
-            <div class="page__links__container">
-                <ul class="page__links__list">
-                    <li class="page__link">
-                        <a href="#projects" class = "link">
-                            ≫ About (Not Created Yet).
-                        </a>
-                    </li>
-                    <li class="page__link">
-                        <a href="#projects" class = "link">
-                            ≫ Projects (Under Construction!).
-                        </a>
-                    </li>
-                </ul>
-            </div>
+    <div class="main" id="topOfPage">
+      <div class="main__container">
+        <div class="main__content">
+          <h1>Joaquin Kataoka.</h1>
+          <h2>Aspiring Computer Engineering Student.</h2>
         </div>
+        <!--Add links bar here-->
+        <div class="page__links__container">
+          <ul class="page__links__list">
+            <li class="page__link">
+              <a href="#projects" class="link"> ≫ About (Not Created Yet). </a>
+            </li>
+            <li class="page__link">
+              <a href="#projects" class="link">
+                ≫ Projects (Under Construction!).
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
     </div>
 
     <!-- Projects Section -->
-    <div class="projects" id = "projects">
+    <div class="projects" id="projects">
+      <div class="projects__container">
         <div class="projects__title__card">
           <h1>Projects.</h1>
         </div>
-        <div class="projects__container">
+        <div class="project_card__container">
+          <!-- Test project card -->
+
           <div class="project__card">
-            <h2>Autonomous Robot Navigation</h2>
-            <p>This project was the final project for my COE 538 Microprocessor Systems course. It involved programming the HCS12 EEBot to navigate a maze autonomously. The major challenges faced for this project were tracking the guidance line, navigating the S-turn, junction decision making, and handing dead-ends. This project was also an introduction to control systems and used basic principles such as right-hand-on-wall and Bang-Bang control.  <a href="https://github.com/Keiji453/EEBot-Maze-Navigation---COE-538" target="_blank">Click for Repo</a></p>
+            <a href="">
+              <div class="project__card_img_container">
+                <img src="Images/Pancake.jpg" alt="" />
+              </div>
+              <div class="project__card_desc_container">
+                <div class="project__card_desc_title_container">
+                  <h3>Generic project title</h3>
+                  <p>Dec 2003</p>
+                </div>
+                <p class="project__card_description">
+                  This is a generic little statement
+                </p>
+                <div class="project__card_desc_tag_container">
+                  <ul>
+                    <li>Git</li>
+                    <li>TS</li>
+                    <li>React</li>
+                  </ul>
+                </div>
+              </div>
+            </a>
           </div>
+
           <div class="project__card">
-            <h2>Mock Bookstore Application</h2>
-            <p>This is miscellaneous text that is being used a place holder for what will be the description of this project. Eventually I want to make these indiviudal project pages so I can give some more insight! <a href="https://github.com/Keiji453/COE528-Group-16-Final-Project" target="_blank">Click for Repo</a></p>
+            <a href="">
+              <div class="project__card_img_container">
+                <img src="Images/Pancake.jpg" alt="" />
+              </div>
+              <div class="project__card_desc_container">
+                <div class="project__card_desc_title_container">
+                  <h3>Generic project title</h3>
+                  <p>Dec 2003</p>
+                </div>
+                <p class="project__card_description">
+                  This is a generic little statement
+                </p>
+                <div class="project__card_desc_tag_container">
+                  <ul>
+                    <li>Git</li>
+                    <li>TS</li>
+                    <li>React</li>
+                  </ul>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="project__card">
+            <a href="">
+              <div class="project__card_img_container">
+                <img src="Images/Pancake.jpg" alt="" />
+              </div>
+              <div class="project__card_desc_container">
+                <div class="project__card_desc_title_container">
+                  <h3>Generic project title</h3>
+                  <p>Dec 2003</p>
+                </div>
+                <p class="project__card_description">
+                  This is a generic little statement
+                </p>
+                <div class="project__card_desc_tag_container">
+                  <ul>
+                    <li>Git</li>
+                    <li>TS</li>
+                    <li>React</li>
+                  </ul>
+                </div>
+              </div>
+            </a>
           </div>
         </div>
+
+        <!--  -->
+        <!-- <div class="project__card">
+          <h2>Autonomous Robot Navigation</h2>
+          <p>
+            This project was the final project for my COE 538 Microprocessor
+            Systems course. It involved programming the HCS12 EEBot to navigate
+            a maze autonomously. The major challenges faced for this project
+            were tracking the guidance line, navigating the S-turn, junction
+            decision making, and handing dead-ends. This project was also an
+            introduction to control systems and used basic principles such as
+            right-hand-on-wall and Bang-Bang control.
+            <a
+              href="https://github.com/Keiji453/EEBot-Maze-Navigation---COE-538"
+              target="_blank"
+              >Click for Repo</a
+            >
+          </p>
+        </div>
+        <div class="project__card">
+          <h2>Mock Bookstore Application</h2>
+          <p>
+            This is miscellaneous text that is being used a place holder for
+            what will be the description of this project. Eventually I want to
+            make these indiviudal project pages so I can give some more insight!
+            <a
+              href="https://github.com/Keiji453/COE528-Group-16-Final-Project"
+              target="_blank"
+              >Click for Repo</a
+            >
+          </p>
+        </div> -->
+      </div>
     </div>
-</body>
+  </body>
 </html>
