@@ -21,7 +21,7 @@
   margin: 0 auto;
   height: 100vh;
   z-index: 0;
-  max-width: 1080px;
+  max-width: var(--content-max-width);
   padding: 0;
 }
 

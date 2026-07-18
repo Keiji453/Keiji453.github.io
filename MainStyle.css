@@ -5,6 +5,10 @@
     font-family: 'Oswald', sans-serif;
 }
 
+:root {
+    --content-max-width: 1080px;
+}
+
 html {
     scroll-behavior: smooth;
 }
@@ -102,10 +106,8 @@ html {
 }
 
 .main__content {
-    position: absolute;
-    top: 20vh;
-    left: 10vw;
-    z-index: 1;
+    max-width: var(--content-max-width);
+    width: 100%;
 }
 
 .main__content h1 {
@@ -122,17 +124,12 @@ html {
 .page__links__container {
     align-self: last baseline;
     display: grid ;
-    height: 60vh;
-    width: 100vw;
     grid-template-columns: 1fr 1fr;
     grid-column: 50vw;
 }
 
 .page__links__list {
     background-color: transparent;
-    margin: 0 9rem;
-    padding: 0 3rem;
-    width: 75%;
     list-style:disc;
 }
 
@@ -140,7 +137,6 @@ html {
     display: flex;
     justify-content: left;
     align-items: left;
-    padding: 0 1rem;
     width: 100%;
 }
 
